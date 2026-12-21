@@ -1,0 +1,573 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+.royal-contact {
+  --maroon: #260b12;
+  --wine: #541b2a;
+  --gold: #b99756;
+  --light-gold: #d9bd83;
+  --ivory: #f7f0e7;
+  --sand: #e5d6c4;
+  --muted: #89766a;
+
+  background: var(--ivory);
+  color: var(--maroon);
+  font-family: 'DM Sans', sans-serif;
+  overflow: hidden;
+}
+
+.royal-contact * {
+  box-sizing: border-box;
+}
+
+.contact-hero {
+  min-height: 690px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--ivory);
+  padding: 100px 25px;
+  background:
+    linear-gradient(rgba(38,11,18,.72), rgba(38,11,18,.82)),
+    url('/images/story-hero.jpg') center 45% / cover no-repeat;
+  border-bottom: 5px double var(--gold);
+}
+
+.contact-hero::before,
+.contact-hero::after {
+  content: "";
+  position: absolute;
+  inset: 17px;
+  border: 1px solid rgba(185,151,86,.65);
+  pointer-events: none;
+}
+
+.contact-hero::after {
+  inset: 25px;
+  border: 1px solid rgba(185,151,86,.25);
+}
+
+.contact-hero-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at center, transparent 5%, rgba(38,11,18,.3) 100%);
+}
+
+.contact-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+  animation: royalFade 1.1s ease both;
+}
+
+.contact-overline {
+  color: var(--light-gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 25px;
+  letter-spacing: 3px;
+}
+
+.hero-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 28px 0;
+  color: var(--gold);
+}
+
+.hero-divider span {
+  width: 65px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.contact-hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(58px, 8vw, 104px);
+  font-weight: 400;
+  line-height: .9;
+  margin: 0 0 25px;
+}
+
+.contact-hero h1 em {
+  color: var(--light-gold);
+}
+
+.contact-hero-content p {
+  max-width: 490px;
+  margin: 0 auto;
+  color: #e7d9c9;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.contact-gold-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 35px;
+  margin-top: 35px;
+  padding: 16px 25px;
+  background: var(--gold);
+  color: var(--maroon);
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  transition: .3s;
+}
+
+.contact-gold-button:hover {
+  background: var(--ivory);
+  transform: translateY(-4px);
+}
+
+.contact-ornament {
+  position: absolute;
+  z-index: 2;
+  color: var(--gold);
+  font-size: 38px;
+}
+
+.top-ornament {
+  top: 55px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.bottom-ornament {
+  bottom: 45px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.hero-bottom-caption {
+  position: absolute;
+  bottom: 27px;
+  z-index: 2;
+  font-size: 8px;
+  letter-spacing: 4px;
+  color: var(--light-gold);
+}
+
+.contact-intro {
+  text-align: center;
+  max-width: 780px;
+  padding: 105px 25px 90px;
+  margin: auto;
+}
+
+.intro-ornament {
+  color: var(--gold);
+  font-size: 40px;
+  line-height: 1;
+  margin: 20px 0;
+}
+
+.contact-section-label {
+  display: block;
+  color: var(--gold);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.contact-intro h2,
+.royal-form-panel h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(46px, 6vw, 72px);
+  font-weight: 400;
+  line-height: .98;
+  margin: 20px 0;
+}
+
+.contact-intro h2 em,
+.royal-form-panel h2 em {
+  color: var(--wine);
+}
+
+.contact-intro p {
+  max-width: 570px;
+  margin: auto;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 2;
+}
+
+.contact-main {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  max-width: 1250px;
+  margin: 0 auto 110px;
+  padding: 0 35px;
+  gap: 30px;
+  align-items: stretch;
+}
+
+.contact-information {
+  position: relative;
+  padding: 55px 45px;
+  color: var(--ivory);
+  background:
+    linear-gradient(rgba(38,11,18,.93), rgba(38,11,18,.96)),
+    url('/images/story-hero.jpg') center/cover;
+}
+
+.contact-info-frame {
+  height: 100%;
+  border: 1px solid rgba(185,151,86,.55);
+  outline: 1px solid rgba(185,151,86,.2);
+  outline-offset: 7px;
+  padding: 30px 25px;
+}
+
+.contact-info-frame h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(40px, 4.5vw, 58px);
+  font-weight: 400;
+  line-height: .98;
+  margin: 24px 0;
+}
+
+.contact-info-frame h2 em {
+  color: var(--light-gold);
+}
+
+.contact-description {
+  color: #d8c8bb;
+  font-size: 11px;
+  line-height: 2;
+  margin-bottom: 40px;
+}
+
+.royal-info-item {
+  display: flex;
+  gap: 17px;
+  padding: 20px 0;
+  border-top: 1px solid rgba(185,151,86,.25);
+}
+
+.info-symbol {
+  color: var(--gold);
+  font-size: 26px;
+}
+
+.royal-info-item small {
+  color: var(--gold);
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.royal-info-item h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
+  font-weight: 500;
+  margin: 5px 0;
+}
+
+.royal-info-item p {
+  color: #d8c8bb;
+  font-size: 10px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.contact-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(185,151,86,.25);
+  padding-top: 25px;
+  margin-top: 15px;
+}
+
+.contact-social span {
+  font-size: 8px;
+  color: var(--gold);
+  letter-spacing: 2px;
+}
+
+.contact-social a {
+  color: var(--ivory);
+  font-size: 9px;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.royal-form-panel {
+  position: relative;
+  padding: 55px 55px 40px;
+  background: #fffaf3;
+  border: 1px solid rgba(185,151,86,.65);
+  box-shadow: 0 15px 50px rgba(38,11,18,.07);
+}
+
+.form-top-ornament {
+  text-align: right;
+  color: var(--gold);
+  font-size: 30px;
+}
+
+.royal-form-panel h2 {
+  font-size: clamp(44px, 5vw, 62px);
+}
+
+.form-intro {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.royal-contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.royal-contact-form label {
+  margin-top: 10px;
+  color: var(--wine);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.royal-contact-form input,
+.royal-contact-form textarea,
+.royal-contact-form select {
+  width: 100%;
+  padding: 14px 12px;
+  border: none;
+  border-bottom: 1px solid rgba(84,27,42,.25);
+  background: transparent;
+  color: var(--maroon);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  outline: none;
+  border-radius: 0;
+}
+
+.royal-contact-form input:focus,
+.royal-contact-form textarea:focus,
+.royal-contact-form select:focus {
+  border-bottom: 1px solid var(--gold);
+}
+
+.royal-contact-form input::placeholder,
+.royal-contact-form textarea::placeholder {
+  color: #aa9b8e;
+}
+
+.royal-contact-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-row > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.royal-submit-button {
+  margin-top: 22px;
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--wine);
+  color: var(--ivory);
+  border: 1px solid var(--gold);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.royal-submit-button:hover {
+  background: var(--gold);
+  color: var(--maroon);
+}
+
+.royal-submit-button span {
+  font-size: 17px;
+}
+
+.form-bottom-note {
+  margin-top: 30px;
+  text-align: center;
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 14px;
+  letter-spacing: 3px;
+}
+
+.form-success {
+  padding: 60px 10px;
+  text-align: center;
+  color: var(--wine);
+}
+
+.form-success > span {
+  font-size: 45px;
+  color: var(--gold);
+}
+
+.form-success h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 45px;
+  margin: 15px 0;
+}
+
+.form-success p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.form-success button {
+  padding: 14px 20px;
+  margin-top: 20px;
+  background: var(--wine);
+  color: var(--ivory);
+  border: none;
+  cursor: pointer;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.contact-closing {
+  position: relative;
+  text-align: center;
+  padding: 90px 20px 100px;
+  color: var(--ivory);
+  background:
+    linear-gradient(rgba(38,11,18,.93), rgba(38,11,18,.96)),
+    url('/images/story-hero.jpg') center/cover;
+  border-top: 4px double var(--gold);
+}
+
+.contact-closing > span {
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  letter-spacing: 3px;
+}
+
+.contact-closing h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(45px, 6vw, 75px);
+  font-weight: 400;
+  line-height: .95;
+  margin: 22px 0;
+}
+
+.contact-closing h2 em {
+  color: var(--light-gold);
+}
+
+.contact-closing p {
+  color: #d9c8b9;
+  font-size: 9px;
+  letter-spacing: 3px;
+  margin-top: 30px;
+}
+
+.closing-flower {
+  margin-top: 30px;
+  color: var(--gold);
+  font-size: 35px;
+}
+
+@keyframes royalFade {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .contact-main {
+    grid-template-columns: 1fr;
+    max-width: 700px;
+  }
+
+  .contact-information {
+    padding: 40px;
+  }
+
+  .royal-form-panel {
+    padding: 45px 35px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-hero {
+    min-height: 590px;
+    padding: 80px 25px;
+  }
+
+  .contact-hero::before {
+    inset: 12px;
+  }
+
+  .contact-hero::after {
+    inset: 19px;
+  }
+
+  .contact-hero h1 {
+    font-size: 62px;
+  }
+
+  .contact-overline {
+    font-size: 19px;
+  }
+
+  .contact-intro {
+    padding: 75px 25px;
+  }
+
+  .contact-main {
+    padding: 0 15px;
+    margin-bottom: 75px;
+    gap: 25px;
+  }
+
+  .contact-information {
+    padding: 28px;
+  }
+
+  .contact-info-frame {
+    padding: 25px 17px;
+  }
+
+  .royal-form-panel {
+    padding: 35px 22px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .contact-closing {
+    padding: 75px 20px;
+  }
+}
